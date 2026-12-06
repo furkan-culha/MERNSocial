@@ -1,4 +1,4 @@
-# 🦙 Lamasocial
+# 🦙 MERNsocial
 
 Facebook benzeri tam özellikli bir sosyal medya platformu. React tabanlı frontend ve Node.js/Express tabanlı backend ile geliştirilmiş full-stack bir web uygulamasıdır.
 
@@ -94,7 +94,7 @@ lamasocial/
 ### 1. Repoyu Klonla
 
 ```bash
-git clone https://github.com/kullanici-adi/lamasocial.git
+git clone https://github.com/furkan-culha/MERNsocial.git
 cd lamasocial
 ```
 
